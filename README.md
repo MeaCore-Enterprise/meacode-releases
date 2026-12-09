@@ -1,8 +1,12 @@
-# MeaCode Releases
+# MeaCode CLI Releases
 
 Official public binary releases for **MeaCode CLI** by **MeaCore Enterprise**.
 
 - **Official Website:** [https://meacode.pages.dev/](https://meacode.pages.dev/)
+- **Installation Guide (Windows, Linux & macOS):** [https://meacode.pages.dev/instalar/](https://meacode.pages.dev/instalar/)
+- **Documentation & CLI Reference:** [https://meacode.pages.dev/docs/](https://meacode.pages.dev/docs/)
+- **18 Native Capabilities:** [https://meacode.pages.dev/capacidades/](https://meacode.pages.dev/capacidades/)
+- **Technical Comparison:** [https://meacode.pages.dev/comparativa/](https://meacode.pages.dev/comparativa/)
 - **Releases & Checksums:** [https://github.com/MeaCore-Enterprise/meacode-releases/releases](https://github.com/MeaCore-Enterprise/meacode-releases/releases)
 
 ## Quick Install
